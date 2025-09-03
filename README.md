@@ -1,3 +1,1 @@
-# https-github.com-juhong-rdv-basic_programming_clas
-shttps://github.com/juhong-rdv/basic_programming_class
-📋cool-helium-9ac.notion.site
+https://cool-helium-9ac.notion.site/2630ead218588038accbf84bab62c368
